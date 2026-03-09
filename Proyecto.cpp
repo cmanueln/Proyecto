@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion=0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -139,15 +139,15 @@ void main()
   		gotoxy(23,10);
   		cout<<"***********************************"<<endl;
   		gotoxy(23,11);
-  		cout<<"*	                                *"<<endl;
+		cout<<"*                                 *"<<endl;
   		gotoxy(23,12);
-  		cout<<"*	        1....Ingreso            *"<<endl;
+		cout<<"*         1....Iniciar Sesion     *"<<endl;
   		gotoxy(23,13);
-  		cout<<"*	        2....Creacion           *"<<endl;
+		cout<<"*         2....Registrar Usuario  *"<<endl;
   		gotoxy(23,14);
-  		cout<<"*	        3....Salir              *"<<endl;
+		cout<<"*         3....Salir              *"<<endl;
   		gotoxy(23,15);
-  		cout<<"*	                                *"<<endl;
+		cout<<"*                                 *"<<endl;
   		gotoxy(23,16);
   		cout<<"***********************************"<<endl;
         ventas.close();
@@ -168,6 +168,7 @@ void main()
   				break;
   			}
 	        case 3:{
+	          cout<<endl<<"  Saliendo del sistema..."<<endl;
 	          break;
 	        }
 
@@ -176,7 +177,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion=0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -671,7 +672,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion=0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1155,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion=0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -2388,7 +2389,13 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    cout<<"          **************************************************"<<endl;
+    cout<<"          *                                                *"<<endl;
+    cout<<"          *           Sistema de Inventario v1.0           *"<<endl;
+    cout<<"          *                                                *"<<endl;
+    cout<<"          *   Desarrollado con enfoque en UX y Accesibilidad *"<<endl;
+    cout<<"          *                                                *"<<endl;
+    cout<<"          **************************************************"<<endl;
+    cout<<endl<<"          Presione cualquier tecla para continuar...";
     getch();
 }
