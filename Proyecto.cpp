@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -157,6 +157,7 @@ void main()
         gcliente.close();
         ginventario.close();
   		gotoxy(24,17);
+		cout<<"Ingrese Opcion: ";
   		cin>>opcion;
   		switch(opcion){
   			case 1:{
@@ -176,7 +177,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -268,7 +269,7 @@ void menu()
 void ingresos()
 {
 	clrscr();
-  	int opcion, i;
+	int opcion = 0, i;
  	time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
@@ -316,6 +317,7 @@ void ingresos()
     gotoxy(23,16);
   	cout<<"6..........Principal"<<endl;
     gotoxy(23,17);
+	cout<<"Ingrese Opcion: ";
   	cin>>opcion;
   	switch(opcion){
   		case 1:{
@@ -671,7 +673,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -724,6 +726,7 @@ void modificaciones()
         gotoxy(30,16);
   		cout<<"5............Principal"<<endl;
         gotoxy(30,17);
+		cout<<"Ingrese Opcion: ";
   		cin>>opcion;
   		switch(opcion){
   			case 1:{
@@ -1154,7 +1157,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1210,6 +1213,7 @@ void reportes()
         gotoxy(25,19);
         cout<<"8.......Principal"<<endl;
         gotoxy(25,20);
+        cout<<"Ingrese Opcion: ";
         cin>>opcion;
         switch(opcion)
         {
@@ -1904,7 +1908,7 @@ void comisionvendedor()
 void eliminaciones()
 {
     system("Color E");
-    int opcion, i;
+    int opcion = 0, i;
     clrscr();
     time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
@@ -1950,6 +1954,7 @@ void eliminaciones()
     gotoxy(23,16);
     cout<<"4..........Principal"<<endl;
     gotoxy(23,17);
+    cout<<"Ingrese Opcion: ";
     cin>>opcion;
     switch(opcion)
     {
@@ -2388,7 +2393,18 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    cout<<endl<<endl;
+    cout<<"                 ***********************************"<<endl;
+    cout<<"                 *                                 *"<<endl;
+    cout<<"                 *        DERECHOS DE AUTOR        *"<<endl;
+    cout<<"                 *                                 *"<<endl;
+    cout<<"                 *   Sistema de Inventario v1.0    *"<<endl;
+    cout<<"                 *   Desarrollado por: [Equipo]    *"<<endl;
+    cout<<"                 *   Guatemala, 2023               *"<<endl;
+    cout<<"                 *                                 *"<<endl;
+    cout<<"                 ***********************************"<<endl;
+    cout<<endl<<endl;
+    cout<<"           Presione cualquier tecla para volver al menu...";
     getch();
 }
