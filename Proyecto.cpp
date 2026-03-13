@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -268,7 +268,7 @@ void menu()
 void ingresos()
 {
 	clrscr();
-  	int opcion, i;
+	int opcion = 0, i;
  	time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
@@ -437,6 +437,9 @@ void productosinventario()
             productos.close();
             consultap.close();
             consultapi.close();
+            cout<<endl;
+            gotoxy(16,17);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
             return;
         }
@@ -671,7 +674,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1157,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1287,6 +1290,8 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+        gotoxy(26,13);
+        cout<<"Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1904,7 +1909,7 @@ void comisionvendedor()
 void eliminaciones()
 {
     system("Color E");
-    int opcion, i;
+    int opcion = 0, i;
     clrscr();
     time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
@@ -2388,7 +2393,10 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    cout<<endl<<endl;
+    cout<<"          Sistema de Inventario - Legacy Edition"<<endl;
+    cout<<"          Desarrollado para entornos compatibles con Borland C++"<<endl;
+    cout<<endl<<endl;
+    cout<<"          Presione cualquier tecla para volver al menu...";
     getch();
 }
