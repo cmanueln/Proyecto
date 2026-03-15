@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -671,7 +671,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1154,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -2301,6 +2301,7 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+    cout<<"Presione cualquier tecla para volver al menu...";
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2342,7 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
 void reproductos()
@@ -2381,6 +2383,7 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     productos.close();
     consultapi.close();
@@ -2388,7 +2391,20 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    gotoxy(23,10);
+    cout<<"***********************************"<<endl;
+    gotoxy(23,11);
+    cout<<"*                                 *"<<endl;
+    gotoxy(23,12);
+    cout<<"*      SISTEMA DE INVENTARIO      *"<<endl;
+    gotoxy(23,13);
+    cout<<"*       Derechos Reservados       *"<<endl;
+    gotoxy(23,14);
+    cout<<"*                                 *"<<endl;
+    gotoxy(23,15);
+    cout<<"***********************************"<<endl;
+    gotoxy(21,17);
+    cout<<"Presione cualquier tecla para continuar...";
     getch();
 }

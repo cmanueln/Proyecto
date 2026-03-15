@@ -1,0 +1,3 @@
+## 2024-05-24 - Addressing 'Mystery Pauses' in Legacy Console UIs
+**Learning:** In legacy console applications using `getch()` for screen pausing, users often encounter 'mystery pauses' where the program waits for input without a visual prompt. This creates confusion and a poor user experience. Additionally, uninitialized variables in menu loops can lead to undefined behavior, making the UI unstable.
+**Action:** Always ensure every `getch()` is preceded by a clear user-facing prompt (e.g., 'Presione cualquier tecla...'). Explicitly initialize control variables in menu loops to ensure predictable navigation and system stability.
