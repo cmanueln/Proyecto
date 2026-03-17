@@ -1,0 +1,3 @@
+## 2024-05-24 - [Legacy UI Stability and Clarity]
+**Learning:** In legacy terminal applications, uninitialized loop variables (like `opcion`) can lead to undefined behavior, causing menus to fail or loops to terminate unexpectedly. Additionally, "mystery pauses" caused by `getch()` without a preceding prompt create a poor user experience as the user is unaware the system is waiting for input.
+**Action:** Always initialize local variables used in UI control loops and ensure every blocking input call (like `getch()`) is preceded by a clear instructional prompt, preferably centered for visibility.
