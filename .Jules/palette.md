@@ -1,0 +1,3 @@
+## 2026-03-21 - Variable Initialization and Credits Screen Polish
+**Learning:** In legacy C++ console apps, uninitialized variables used in while-loop conditions can lead to unpredictable application behavior or immediate exits. Additionally, informational screens like 'derechos()' (credits) often lack visual hierarchy and explicit navigation prompts, creating "mystery pauses" where users are unsure if the program is hanging or waiting for input.
+**Action:** Always initialize loop control variables to a safe default (like 0) and ensure every `getch()` or pause is preceded by a clear instruction such as "Presione cualquier tecla para continuar...". Use established visual patterns (like ASCII 219 borders) to maintain consistency with the rest of the application's UI.
