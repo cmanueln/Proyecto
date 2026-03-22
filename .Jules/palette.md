@@ -1,0 +1,3 @@
+## 2026-03-22 - Enhanced Credits screen and eliminated mystery pause
+**Learning:** In legacy console applications, every instance of `getch()` used for pausing the screen must be preceded by a user prompt (e.g., 'Presione cualquier tecla para volver al menu...') to avoid 'mystery pauses' where the user is unaware the program is waiting for input. Using ASCII characters like 219 for frames and `system("Color X")` for background colors are standard patterns for improving visual hierarchy.
+**Action:** Always audit for missing user prompts before `getch()` or similar input-waiting functions in CLI apps. Use established visual patterns (frames, colors) to make informative screens more engaging.
