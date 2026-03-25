@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -398,6 +398,8 @@ void productosinventario()
             gotoxy(16,10);
   	        textcolor(RED);cprintf("Ya existe un Producto con ese Codigo");
   	        repetido=true;
+            gotoxy(16,11);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
   	        break;
       	}
@@ -437,6 +439,8 @@ void productosinventario()
             productos.close();
             consultap.close();
             consultapi.close();
+            gotoxy(16,17);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
             return;
         }
@@ -448,6 +452,8 @@ void productosinventario()
         gotoxy(16,19);
       	cout<<"Guardado Correctamente..."<<endl;
       	productos<<ingreso.auxcod<<" "<<ingreso.nombre<<" "<<ingreso.descripcion<<" "<<ingreso.costo<<" "<<ingreso.ganancia<<" "<<ingreso.proveedor<<" "<<" "<<ingreso.min<<" "<<ingreso.max<<endl;
+        gotoxy(16,21);
+        cout<<"Presione cualquier tecla para continuar...";
     	getch();
       }
 
@@ -501,7 +507,10 @@ void clientes()
             cout<<"Ya existe un Clientes con el NIT No.: "<<cliente.auxnit<<endl;
             repetido=true;
             gcliente.close();
-        consultac.close();
+            consultac.close();
+            gotoxy(15,14);
+            cout<<"Presione cualquier tecla para continuar...";
+            getch();
             break;
         }
         consultac>>cliente.nit;
@@ -671,7 +680,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1163,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1276,6 +1285,8 @@ void loge()
         	strcpy(nombre,login.nombre);
         	strcpy(apellido,login.apellidos);
   	    	codigo=login.codigo;
+            gotoxy(28,14);
+            cout<<"Presione cualquier tecla para continuar...";
         	getch();
   	    	menu();
   	  	}
@@ -1287,6 +1298,8 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+        gotoxy(26,14);
+        cout<<"Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1406,6 +1419,8 @@ void proveedores()
 
     gproveedores.close();
     consultap.close();
+    gotoxy(16,18);
+    cout<<"Presione cualquier tecla para continuar...";
     getch();
 }
 void facturacion()
@@ -2388,7 +2403,27 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(33,12);
+    cout<<"Version 1.0"<<endl;
+    gotoxy(25,14);
+    cout<<"Desarrollado por: Palette UX Agent"<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
