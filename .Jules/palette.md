@@ -1,0 +1,3 @@
+## 2026-03-27 - Eliminating 'Mystery Pauses' in Legacy Console UIs
+**Learning:** In legacy C++ console applications using `getch()` to pause execution (e.g., after displaying a message), the absence of a user prompt causes 'mystery pauses' where the user is unsure if the program is hanging or waiting for input. This significantly degrades the user experience, especially on error or confirmation screens.
+**Action:** Always precede `getch()` calls with a descriptive prompt such as "Presione cualquier tecla para continuar..." or "Presione cualquier tecla para volver al menu...", typically positioned at `gotoxy(24, 14)` or `gotoxy(24, 20)` for consistent visual centering in an 80x25 layout.
