@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -671,7 +671,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1154,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1697,6 +1697,8 @@ void existenciainventario()
     }
   	gotoxy(26,14);
     cout<<"TOTAL EN EXISTENCIA.. "<<(existencia-resta)<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
     ventas.close();
     consultav.close();
@@ -1771,12 +1773,14 @@ void productoacomprar()
         consultapi>>ingreso.cod;
     }
     cout<<"          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
+    getch();
     ventas.close();
     consultav.close();
     consultac.close();
     consultapi.close();
     consultap.close();
-    getch();
 }
 void ventasdeldia()
 {
@@ -1823,6 +1827,8 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
     ventas.close();
     consultav.close();
@@ -1895,6 +1901,8 @@ void comisionvendedor()
     cout<<"El "<<porcentaje<<" Porciento Sobre; Q"<<total<<endl;
     gotoxy(24,11);
     cout<<"La comision del vendedor es; Q"<<comision<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();    
     ventas.close();
     consultav.close();
@@ -2301,6 +2309,8 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2351,8 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
 }
 void reproductos()
@@ -2381,6 +2393,8 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
     productos.close();
     consultapi.close();
@@ -2388,7 +2402,25 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(29,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(31,12);
+    cout<<"Derechos de Autor"<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
 }
