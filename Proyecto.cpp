@@ -1276,6 +1276,8 @@ void loge()
         	strcpy(nombre,login.nombre);
         	strcpy(apellido,login.apellidos);
   	    	codigo=login.codigo;
+                gotoxy(24,14);
+                cout<<"Presione cualquier tecla para continuar...";
         	getch();
   	    	menu();
   	  	}
@@ -1287,6 +1289,8 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+                gotoxy(24,14);
+                cout<<"Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1687,6 +1691,8 @@ void existenciainventario()
     {
         gotoxy(34,11);
         cout<<"No encontrado"<<endl;
+        gotoxy(24,14);
+        cout<<"Presione cualquier tecla para continuar...";
         getch();
         ventas.close();
         consultav.close();
@@ -1697,6 +1703,8 @@ void existenciainventario()
     }
   	gotoxy(26,14);
     cout<<"TOTAL EN EXISTENCIA.. "<<(existencia-resta)<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1776,6 +1784,8 @@ void productoacomprar()
     consultac.close();
     consultapi.close();
     consultap.close();
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
 void ventasdeldia()
@@ -1823,6 +1833,8 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1895,6 +1907,8 @@ void comisionvendedor()
     cout<<"El "<<porcentaje<<" Porciento Sobre; Q"<<total<<endl;
     gotoxy(24,11);
     cout<<"La comision del vendedor es; Q"<<comision<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();    
     ventas.close();
     consultav.close();
@@ -2047,6 +2061,8 @@ void eliproductosinventario()
                         clrscr();
                         gotoxy(29,11);
                         cout<<"Eliminado Correctamente"<<endl;   
+                        gotoxy(24,14);
+                        cout<<"Presione cualquier tecla para continuar...";
                     }
                     else
                     {
@@ -2069,6 +2085,8 @@ void eliproductosinventario()
         clrscr();
         gotoxy(34,11);
         cout<<"No Encontrado"<<endl;
+        gotoxy(24,14);
+        cout<<"Presione cualquier tecla para continuar...";
         consultapi.close();
         Temp.close();
         productos.close();
@@ -2147,6 +2165,8 @@ void eliclientes()
                         clrscr();
                         gotoxy(29,11);
                         cout<<"Eliminado Correctamente"<<endl;
+                        gotoxy(24,14);
+                        cout<<"Presione cualquier tecla para continuar...";
                     }
                     else
                     {
@@ -2168,6 +2188,8 @@ void eliclientes()
     clrscr();
     gotoxy(34,11);
     cout<<"No Encontrado"<<endl;
+    gotoxy(24,14);
+    cout<<"Presione cualquier tecla para continuar...";
     consultac.close();
     Temp.close();
     gcliente.close();
@@ -2243,7 +2265,8 @@ void eliproveedores()
                         clrscr();
                         gotoxy(29,11);
                         cout<<"Eliminado Correctamente"<<endl;
-                  
+                        gotoxy(24,14);
+                        cout<<"Presione cualquier tecla para continuar...";
                     }
                     else
                     {
@@ -2266,6 +2289,8 @@ void eliproveedores()
         clrscr();
         gotoxy(34,11);
         cout<<"No Encontrado"<<endl;
+        gotoxy(24,14);
+        cout<<"Presione cualquier tecla para continuar...";
         consultap.close();
         Temp.close();
         gproveedores.close();
@@ -2301,6 +2326,8 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+        gotoxy(24,20);
+        cout<<"Presione cualquier tecla para volver al menu...";
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2368,8 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
 void reproductos()
@@ -2381,6 +2410,8 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     productos.close();
     consultapi.close();
@@ -2390,5 +2421,7 @@ void derechos()
     clrscr();
     cout<<""<<endl;
     cout<<""<<endl;
+    gotoxy(24,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
