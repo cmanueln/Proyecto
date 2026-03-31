@@ -1,0 +1,3 @@
+## 2026-03-31 - [Legacy UI Stability and Missing Screens]
+**Learning:** In legacy C++ console applications, uninitialized local variables (like `opcion`) can cause non-deterministic UI behavior where menus might fail to load entirely if the garbage value matches an exit condition. Additionally, empty placeholder functions like `derechos()` provide a poor user experience, appearing as a "flicker" or "freeze" to the user.
+**Action:** Always audit for uninitialized loop control variables and ensure all menu-accessible functions provide clear visual feedback and a navigation prompt (e.g., "Presione cualquier tecla para volver...") before a `getch()` call.
