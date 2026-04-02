@@ -1,0 +1,3 @@
+## 2026-04-02 - Eliminate Mystery Pauses in Legacy Console UIs
+**Learning:** Legacy console applications often use `getch()` for screen persistence, but without an explicit user prompt, these pauses appear as "system freezes" or "mystery pauses," creating a frustrating and unintuitive user experience. Horizontal centering in an 80-column terminal is achieved with `(80 - text_length) / 2`.
+**Action:** Always pair `getch()` calls with a descriptive navigation prompt (e.g., 'Presione cualquier tecla para volver al menu...') at a centered `gotoxy` coordinate (e.g., `(17, 20)` for a 46-character prompt). Ensure both error and success feedback loops include these prompts to prevent immediate screen clearing in iterative loops.
