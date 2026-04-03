@@ -398,6 +398,8 @@ void productosinventario()
             gotoxy(16,10);
   	        textcolor(RED);cprintf("Ya existe un Producto con ese Codigo");
   	        repetido=true;
+            gotoxy(17,20);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
   	        break;
       	}
@@ -1463,6 +1465,8 @@ void facturacion()
             consultac.close();
             consultapi.close();
             consultap.close();
+            gotoxy(17,20);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
             break;
         }
@@ -2147,6 +2151,8 @@ void eliclientes()
                         clrscr();
                         gotoxy(29,11);
                         cout<<"Eliminado Correctamente"<<endl;
+                        gotoxy(24,15);
+                        cout<<"Presione cualquier tecla para continuar...";
                     }
                     else
                     {
