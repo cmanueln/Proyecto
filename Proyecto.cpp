@@ -398,6 +398,7 @@ void productosinventario()
             gotoxy(16,10);
   	        textcolor(RED);cprintf("Ya existe un Producto con ese Codigo");
   	        repetido=true;
+            gotoxy(16, 20); cout << "Presione cualquier tecla para continuar...";
             getch();
   	        break;
       	}
@@ -437,6 +438,7 @@ void productosinventario()
             productos.close();
             consultap.close();
             consultapi.close();
+            gotoxy(16, 20); cout << "Presione cualquier tecla para volver al menu...";
             getch();
             return;
         }
@@ -448,6 +450,7 @@ void productosinventario()
         gotoxy(16,19);
       	cout<<"Guardado Correctamente..."<<endl;
       	productos<<ingreso.auxcod<<" "<<ingreso.nombre<<" "<<ingreso.descripcion<<" "<<ingreso.costo<<" "<<ingreso.ganancia<<" "<<ingreso.proveedor<<" "<<" "<<ingreso.min<<" "<<ingreso.max<<endl;
+	gotoxy(16, 20); cout << "Presione cualquier tecla para volver al menu...";
     	getch();
       }
 
@@ -1276,6 +1279,7 @@ void loge()
         	strcpy(nombre,login.nombre);
         	strcpy(apellido,login.apellidos);
   	    	codigo=login.codigo;
+		gotoxy(20, 20); cout << "Presione cualquier tecla para continuar...";
         	getch();
   	    	menu();
   	  	}
@@ -1287,6 +1291,7 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+		gotoxy(20, 20); cout << "Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1342,6 +1347,7 @@ void ingresolog()
 
     log.close();
     consultal.close();
+    gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
     getch();
 }
 void proveedores()
@@ -1463,6 +1469,7 @@ void facturacion()
             consultac.close();
             consultapi.close();
             consultap.close();
+            gotoxy(24, 20); cout << "Presione cualquier tecla para continuar...";
             getch();
             break;
         }
@@ -1499,6 +1506,7 @@ void facturacion()
     {
       	gotoxy(24,10);
         cout<<"No encontrado"<<endl;
+        gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
         getch();
         ventas.close();
         ginventario.close();
@@ -1557,6 +1565,7 @@ void facturacion()
     {
       	gotoxy(24,16);
         cout<<"no encontrado"<<endl;
+        gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
         getch();
         ventas.close();
         ginventario.close();
@@ -1592,6 +1601,7 @@ void facturacion()
     strcpy(fac.descripcionproducto,ingreso.descripcion);
     strcpy(fac.nombreproducto,ingreso.nombre);
     fac.costo=precio;
+    gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
     getch();
     ventas<<fac.nofactura<<" "<<fac.nombrecliente<<" "<<fac.nitcliente<<" "<<fac.direccioncliente<<" "<<fac.telefonocliente<<" "<<fac.fecha<<" "<<fac.auxcod<<" "<<fac.nombreproducto<<" "<<fac.descripcionproducto<<" "<<fac.costo<<" "<<fac.cantidad<<" "<<fac.total<<" "<<fac.codigo<<endl;
     ventas.close();
