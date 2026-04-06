@@ -326,6 +326,8 @@ void ingresos()
         clrscr();
         gotoxy(15,10);
   			textcolor(RED);cprintf("Ingreso de empleados omitido por inicio de logueo");
+        gotoxy(24,14);
+        cout<<"Presione cualquier tecla para continuar...";
   			getch();
   			break;
   		}
@@ -398,6 +400,8 @@ void productosinventario()
             gotoxy(16,10);
   	        textcolor(RED);cprintf("Ya existe un Producto con ese Codigo");
   	        repetido=true;
+            gotoxy(16,20);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
   	        break;
       	}
