@@ -326,6 +326,8 @@ void ingresos()
         clrscr();
         gotoxy(15,10);
   			textcolor(RED);cprintf("Ingreso de empleados omitido por inicio de logueo");
+            gotoxy(24, 14);
+            cout << "Presione cualquier tecla para continuar...";
   			getch();
   			break;
   		}
@@ -1463,6 +1465,8 @@ void facturacion()
             consultac.close();
             consultapi.close();
             consultap.close();
+            gotoxy(24, 20);
+            cout << "Presione cualquier tecla para continuar...";
             getch();
             break;
         }
@@ -1499,6 +1503,8 @@ void facturacion()
     {
       	gotoxy(24,10);
         cout<<"No encontrado"<<endl;
+        gotoxy(24, 20);
+        cout << "Presione cualquier tecla para continuar...";
         getch();
         ventas.close();
         ginventario.close();
@@ -1823,6 +1829,8 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -2301,6 +2309,8 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2351,8 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
 }
 void reproductos()
@@ -2381,6 +2393,8 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
     productos.close();
     consultapi.close();
@@ -2388,7 +2402,27 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    int i;
+    system("Color B");
+    for(i=1;i<81;i++)
+    {
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++)
+    {
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(32,12);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
 }

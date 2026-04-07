@@ -1,0 +1,3 @@
+## 2026-04-07 - Standardizing UX Prompts in Legacy Terminal Apps
+**Learning:** In legacy C++ terminal applications using `getch()` for screen pausing, the lack of an explicit user prompt (e.g., "Presione cualquier tecla...") creates "mystery pauses" that cause user anxiety and confusion. Centering these prompts at standard coordinates like `gotoxy(17, 20)` for 80-column displays provides a consistent and accessible navigation pattern.
+**Action:** Always audit for `getch()` calls and ensure they are preceded by an informative, centered prompt to guide the user back to the menu or the next screen.
