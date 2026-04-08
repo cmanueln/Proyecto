@@ -817,6 +817,8 @@ void modclientes()
             gotoxy(18,24);
       		cout<<"Modificado!"<<endl;
       		Temp<<cliente.auxnit<<" "<<cliente.auxnombre<<" "<<cliente.auxdireccion<<" "<<cliente.auxtelefono<<" "<<cliente.auxlimitecredito<<endl;
+            gotoxy(20,20);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
   		}
   		else
@@ -834,6 +836,8 @@ void modclientes()
         Temp.close();
         gcliente.close();
         consultac.close();
+        gotoxy(20,13);
+        cout<<"Presione cualquier tecla para continuar...";
         getch();
     }
 
@@ -918,6 +922,8 @@ void modempleados()
         cout<<"Modificado!"<<endl;
         gotoxy(18,26);
         cout<<"Se actualizara la proxima vez que inicie sesion"<<endl;
+        gotoxy(20,20);
+        cout<<"Presione cualquier tecla para continuar...";
         getch();
         Temp<<login.codigo<<" "<<login.auxapellidos<<" "<<login.auxnombre<<" "<<login.auxdpi<<" "<<login.auxpor<<" "<<login.user<<" "<<login.auxcontr<<endl;
   		}
@@ -936,6 +942,8 @@ void modempleados()
         Temp.close();
 	  	consultal.close();
 	    log.close();
+        gotoxy(20,13);
+        cout<<"Presione cualquier tecla para continuar...";
         getch();
     }
     if(encontrado==true){
@@ -1044,6 +1052,8 @@ void modproductos()
       		Temp<<ingreso.cod<<" "<<ingreso.auxnombre<<" "<<ingreso.auxdescripcion<<" "<<ingreso.auxcosto<<" "<<ingreso.auxganancia<<" "<<ingreso.auxproveedor<<" "<<ingreso.auxmin<<" "<<ingreso.auxmax<<endl;
             gotoxy(21,30);
             cout<<"Modificado!"<<endl;
+            gotoxy(20,20);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
   		}
   		else
@@ -1056,6 +1066,8 @@ void modproductos()
     {
         gotoxy(28,11);
         cout<<"Codigo no ha sido creado"<<endl;
+        gotoxy(20,13);
+        cout<<"Presione cualquier tecla para continuar...";
         getch();
     }
   	Temp.close();
@@ -1130,6 +1142,8 @@ void modproveedores()
             gotoxy(20,22);
             cout<<"Modificado!"<<endl;
       		Temp<<prov.auxnit<<" "<<prov.auxnombre<<" "<<prov.auxdireccion<<" "<<prov.auxtelefono<<endl;
+            gotoxy(20,20);
+            cout<<"Presione cualquier tecla para continuar...";
             getch();
   		}
   		else
@@ -1143,6 +1157,8 @@ void modproveedores()
     {
         gotoxy(26,11);
         cout<<"No. de NIT no ha sido creado"<<endl;
+        gotoxy(20,13);
+        cout<<"Presione cualquier tecla para continuar...";
         getch();
     }
 
