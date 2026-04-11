@@ -1,0 +1,3 @@
+## 2026-04-11 - Standardizing Terminal UI Flow
+**Learning:** In legacy terminal applications, users can experience "menu fatigue" if sub-menus return them to the root menu after every action. Consistently wrapping sub-menus in persistence loops (e.g., `while` loops) and providing clear, centered navigation prompts (e.g., `gotoxy(17, 20)`) significantly reduces cognitive load and prevents "mystery pauses".
+**Action:** Always audit for uninitialized menu control variables and ensure sub-menus persist until explicitly exited by the user. Use standardized coordinates for feedback prompts to maintain visual rhythm.
