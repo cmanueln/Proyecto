@@ -267,8 +267,10 @@ void menu()
 }
 void ingresos()
 {
+	int opcion=0, i;
+	while(opcion!=6)
+    {
 	clrscr();
-  	int opcion, i;
  	time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
@@ -345,7 +347,8 @@ void ingresos()
   		case 6:{
   			break;
   		}
-  	}  
+	}
+    }
 }
 void productosinventario()
 {
@@ -1904,7 +1907,9 @@ void comisionvendedor()
 void eliminaciones()
 {
     system("Color E");
-    int opcion, i;
+    int opcion=0, i;
+    while(opcion!=4)
+    {
     clrscr();
     time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
@@ -1968,6 +1973,7 @@ void eliminaciones()
         case 4:{
             break;
         }
+    }
     }  
 }
 void eliproductosinventario()
