@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -1276,6 +1276,8 @@ void loge()
         	strcpy(nombre,login.nombre);
         	strcpy(apellido,login.apellidos);
   	    	codigo=login.codigo;
+            gotoxy(20,15);
+            cout<<"Presione cualquier tecla para ingresar...";
         	getch();
   	    	menu();
   	  	}
@@ -1287,6 +1289,8 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+        gotoxy(20,15);
+        cout<<"Presione cualquier tecla para reintentar...";
   		getch();
   	}
   	consultal.close();
@@ -1342,6 +1346,8 @@ void ingresolog()
 
     log.close();
     consultal.close();
+    gotoxy(20,24);
+    cout<<"Presione cualquier tecla para continuar...";
     getch();
 }
 void proveedores()
