@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion=0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion=0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -267,8 +267,10 @@ void menu()
 }
 void ingresos()
 {
+	int opcion=0, i;
+    while(opcion!=6)
+    {
 	clrscr();
-  	int opcion, i;
  	time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
@@ -345,7 +347,8 @@ void ingresos()
   		case 6:{
   			break;
   		}
-  	}  
+	}
+    }
 }
 void productosinventario()
 {
@@ -671,7 +674,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion=0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1157,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion=0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1903,8 +1906,10 @@ void comisionvendedor()
 }
 void eliminaciones()
 {
+    int opcion=0, i;
+    while(opcion!=4)
+    {
     system("Color E");
-    int opcion, i;
     clrscr();
     time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
@@ -1968,6 +1973,7 @@ void eliminaciones()
         case 4:{
             break;
         }
+    }
     }  
 }
 void eliproductosinventario()
@@ -2388,7 +2394,26 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    int i;
+    for(i=1;i<81;i++)
+    {
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++)
+    {
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(32,12);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..." << endl;
     getch();
 }
