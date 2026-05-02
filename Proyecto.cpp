@@ -326,6 +326,8 @@ void ingresos()
         clrscr();
         gotoxy(15,10);
   			textcolor(RED);cprintf("Ingreso de empleados omitido por inicio de logueo");
+        gotoxy(20,14);
+        cout<<"Presione cualquier tecla para continuar...";
   			getch();
   			break;
   		}
@@ -1276,6 +1278,8 @@ void loge()
         	strcpy(nombre,login.nombre);
         	strcpy(apellido,login.apellidos);
   	    	codigo=login.codigo;
+          gotoxy(20,15);
+          cout<<"Presione cualquier tecla para continuar...";
         	getch();
   	    	menu();
   	  	}
@@ -1287,6 +1291,8 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+      gotoxy(20,15);
+      cout<<"Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1342,6 +1348,8 @@ void ingresolog()
 
     log.close();
     consultal.close();
+    gotoxy(20,24);
+    cout<<"Presione cualquier tecla para continuar...";
     getch();
 }
 void proveedores()
@@ -2388,7 +2396,27 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++)
+    {
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++)
+    {
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(32,12);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
 }
