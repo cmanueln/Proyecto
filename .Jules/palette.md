@@ -1,0 +1,3 @@
+## 2026-05-02 - [Standardized Navigation Prompts]
+**Learning:** Legacy terminal applications often suffer from "mystery pauses" where the user is unsure why the application isn't responding (usually waiting for input via `getch()`). Providing a standardized, centered feedback prompt (e.g., "Presione cualquier tecla para continuar...") at a consistent screen location (`gotoxy(20, y)`) significantly reduces user anxiety and improves the perceived responsiveness of the UI.
+**Action:** Always accompany `getch()` calls with a descriptive navigation prompt, especially in informational or error screens, and ensure they are horizontally centered for an 80-column display.
