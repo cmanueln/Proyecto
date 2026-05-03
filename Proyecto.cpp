@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion=0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -268,7 +268,7 @@ void menu()
 void ingresos()
 {
 	clrscr();
-  	int opcion, i;
+	int opcion=0, i;
  	time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
@@ -671,7 +671,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion=0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1154,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion=0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1687,6 +1687,8 @@ void existenciainventario()
     {
         gotoxy(34,11);
         cout<<"No encontrado"<<endl;
+        gotoxy(17,20);
+        cout<<"Presione cualquier tecla para volver al menu...";
         getch();
         ventas.close();
         consultav.close();
@@ -1697,6 +1699,8 @@ void existenciainventario()
     }
   	gotoxy(26,14);
     cout<<"TOTAL EN EXISTENCIA.. "<<(existencia-resta)<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1771,6 +1775,7 @@ void productoacomprar()
         consultapi>>ingreso.cod;
     }
     cout<<"          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"<<endl;
+    cout<<endl<<"          Presione cualquier tecla para volver al menu...";
     ventas.close();
     consultav.close();
     consultac.close();
@@ -1823,6 +1828,7 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    cout<<endl<<"          Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1895,6 +1901,8 @@ void comisionvendedor()
     cout<<"El "<<porcentaje<<" Porciento Sobre; Q"<<total<<endl;
     gotoxy(24,11);
     cout<<"La comision del vendedor es; Q"<<comision<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();    
     ventas.close();
     consultav.close();
@@ -1904,7 +1912,7 @@ void comisionvendedor()
 void eliminaciones()
 {
     system("Color E");
-    int opcion, i;
+    int opcion=0, i;
     clrscr();
     time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
@@ -2301,6 +2309,7 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+	cout<<endl<<"          Presione cualquier tecla para volver al menu...";
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2339,6 +2348,7 @@ void reproveedores()
         consultap>>prov.nit;
     }   
 
+    cout<<endl<<"          Presione cualquier tecla para volver al menu...";
     gproveedores.close();
     consultap.close();
     getch();
@@ -2381,6 +2391,7 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    cout<<endl<<"          Presione cualquier tecla para volver al menu...";
     getch();
     productos.close();
     consultapi.close();
