@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion=0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion=0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -267,9 +267,11 @@ void menu()
 }
 void ingresos()
 {
-	clrscr();
-  	int opcion, i;
- 	time_t tiempo = time(0);
+	int opcion=0, i;
+	while(opcion!=6)
+    {
+	    clrscr();
+	    time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
@@ -345,7 +347,8 @@ void ingresos()
   		case 6:{
   			break;
   		}
-  	}  
+	    }
+    }
 }
 void productosinventario()
 {
@@ -448,6 +451,8 @@ void productosinventario()
         gotoxy(16,19);
       	cout<<"Guardado Correctamente..."<<endl;
       	productos<<ingreso.auxcod<<" "<<ingreso.nombre<<" "<<ingreso.descripcion<<" "<<ingreso.costo<<" "<<ingreso.ganancia<<" "<<ingreso.proveedor<<" "<<" "<<ingreso.min<<" "<<ingreso.max<<endl;
+        gotoxy(24,20);
+        cout << "Presione cualquier tecla para continuar..." << endl;
     	getch();
       }
 
@@ -522,6 +527,8 @@ void clientes()
         gcliente<<cliente.auxnit<<" "<<cliente.nombre<<" "<<cliente.direccion<<" "<<cliente.telefono<<" "<<cliente.limitecredito<<endl;
         gcliente.close();
         consultac.close();
+        gotoxy(24,20);
+        cout << "Presione cualquier tecla para continuar..." << endl;
         getch();
     }
 
@@ -1342,6 +1349,8 @@ void ingresolog()
 
     log.close();
     consultal.close();
+    gotoxy(20,24);
+    cout << "Presione cualquier tecla para continuar..." << endl;
     getch();
 }
 void proveedores()
@@ -1406,6 +1415,8 @@ void proveedores()
 
     gproveedores.close();
     consultap.close();
+    gotoxy(24,20);
+    cout << "Presione cualquier tecla para continuar..." << endl;
     getch();
 }
 void facturacion()
@@ -1463,6 +1474,8 @@ void facturacion()
             consultac.close();
             consultapi.close();
             consultap.close();
+        gotoxy(24,20);
+        cout << "Presione cualquier tecla para continuar..." << endl;
             getch();
             break;
         }
@@ -1903,9 +1916,11 @@ void comisionvendedor()
 }
 void eliminaciones()
 {
-    system("Color E");
-    int opcion, i;
-    clrscr();
+    int opcion=0, i;
+    while(opcion!=4)
+    {
+        system("Color E");
+        clrscr();
     time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
@@ -1969,6 +1984,7 @@ void eliminaciones()
             break;
         }
     }  
+    }
 }
 void eliproductosinventario()
 {
@@ -2388,7 +2404,27 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++)
+    {
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++)
+    {
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(32,12);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..." << endl;
     getch();
 }

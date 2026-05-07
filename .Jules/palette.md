@@ -1,0 +1,3 @@
+## 2026-05-07 - [Standardized Terminal UX Patterns]
+**Learning:** Legacy terminal applications often suffer from "mystery pauses" and "menu fatigue". Standardizing navigation prompts at centered coordinates (e.g., `gotoxy(17, 20)`) and wrapping sub-menus in persistence loops significantly improves the user's mental model and workflow efficiency. Additionally, explicit initialization of control variables in C++ is critical for reliable loop entry.
+**Action:** Always audit menu control variables for initialization and ensure every `getch()` pause is preceded by a clear, centered instruction to the user.
