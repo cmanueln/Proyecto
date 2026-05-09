@@ -1,0 +1,3 @@
+## 2026-05-06 - [Legacy Terminal Navigation & Feedback]
+**Learning:** Legacy C++ console applications often suffer from two major UX issues: "ghost exits" caused by uninitialized loop control variables containing garbage values, and "mystery pauses" where the application waits for input (`getch()`) without prompting the user.
+**Action:** Always initialize menu control variables (e.g., `opcion = 0`) to ensure reliable loop entry. Consistently apply a standardized navigation prompt (e.g., "Presione cualquier tecla para volver al menu...") before every blocking input call in report and informational screens.
