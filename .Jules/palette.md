@@ -1,0 +1,3 @@
+## 2026-05-06 - Polished informational screens and standardized navigation prompts
+**Learning:** Legacy terminal applications often lack clear navigation prompts, leading to "mystery pauses" where the user is unsure how to proceed. Standardizing these prompts and providing a clean, framed UI for informational screens significantly improves perceived quality and usability.
+**Action:** Always include a clear "Press any key to..." prompt at a consistent location (e.g., centered bottom) before `getch()` calls on static screens. Use visual frames and appropriate colors to distinguish informational modules.
