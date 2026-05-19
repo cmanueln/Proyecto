@@ -1287,6 +1287,7 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+		gotoxy(20, 15); cout << "Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1319,6 +1320,8 @@ void ingresolog()
         	clrscr();
         	gotoxy(20,10);
         	textcolor(RED);cprintf("Lo sentimos, Codigo o Usuario ya en Uso");
+        gotoxy(20, 15); cout << "Presione cualquier tecla para continuar...";
+        getch();
         	repetido=true;
         	log.close();
         	consultal.close();
@@ -1342,6 +1345,7 @@ void ingresolog()
 
     log.close();
     consultal.close();
+    gotoxy(20, 24); cout << "Presione cualquier tecla para continuar...";
     getch();
 }
 void proveedores()
