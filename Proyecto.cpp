@@ -2388,7 +2388,25 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(32,12);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
 }
