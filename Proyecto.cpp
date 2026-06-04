@@ -1697,6 +1697,8 @@ void existenciainventario()
     }
   	gotoxy(26,14);
     cout<<"TOTAL EN EXISTENCIA.. "<<(existencia-resta)<<endl;
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1776,6 +1778,7 @@ void productoacomprar()
     consultac.close();
     consultapi.close();
     consultap.close();
+    cout << endl << "Presione cualquier tecla para volver al menu...";
     getch();
 }
 void ventasdeldia()
@@ -1823,6 +1826,7 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    cout << endl << "Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1895,6 +1899,8 @@ void comisionvendedor()
     cout<<"El "<<porcentaje<<" Porciento Sobre; Q"<<total<<endl;
     gotoxy(24,11);
     cout<<"La comision del vendedor es; Q"<<comision<<endl;
+    gotoxy(17, 20);
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();    
     ventas.close();
     consultav.close();
@@ -2301,6 +2307,7 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+	cout << "Presione cualquier tecla para volver al menu...";
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2348,7 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
 }
 void reproductos()
@@ -2381,6 +2389,7 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    cout << "Presione cualquier tecla para volver al menu...";
     getch();
     productos.close();
     consultapi.close();
