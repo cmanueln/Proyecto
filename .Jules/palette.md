@@ -1,0 +1,3 @@
+## 2025-05-22 - Standardized Authentication Feedback
+**Learning:** Legacy terminal applications often suffer from "mystery pauses" where the screen clears or hangs without clear instructions, especially during authentication or data saving operations. Centering a standardized prompt like "Presione cualquier tecla para continuar..." at `gotoxy(20, 15)` (for center-screen errors) or `gotoxy(20, 24)` (for footer-level success) significantly improves the user's sense of control.
+**Action:** Always verify if a `getch()` or similar blocking input call is preceded by a clear navigation or feedback prompt; if missing, implement centered standardized prompts to resolve user ambiguity.

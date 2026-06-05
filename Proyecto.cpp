@@ -1276,6 +1276,7 @@ void loge()
         	strcpy(nombre,login.nombre);
         	strcpy(apellido,login.apellidos);
   	    	codigo=login.codigo;
+		gotoxy(20, 24); cout << "Presione cualquier tecla para continuar...";
         	getch();
   	    	menu();
   	  	}
@@ -1287,6 +1288,7 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+		gotoxy(20, 15); cout << "Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1320,6 +1322,7 @@ void ingresolog()
         	gotoxy(20,10);
         	textcolor(RED);cprintf("Lo sentimos, Codigo o Usuario ya en Uso");
         	repetido=true;
+        gotoxy(20, 15); cout << "Presione cualquier tecla para continuar...";
         	log.close();
         	consultal.close();
         	break;
@@ -1338,6 +1341,7 @@ void ingresolog()
       	cout<<"                            Guardado Correctamente"<<endl;
       	cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
       	log<<login.auxcodigo<<" "<<login.apellidos<<" "<<login.nombre<<" "<<login.dpi<<" "<<login.por<<" "<<login.auxuser<<" "<<login.contr<<endl;
+	gotoxy(20, 24); cout << "Presione cualquier tecla para continuar...";
     }
 
     log.close();
