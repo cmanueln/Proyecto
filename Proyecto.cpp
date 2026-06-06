@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -267,13 +267,15 @@ void menu()
 }
 void ingresos()
 {
-	clrscr();
-  	int opcion, i;
- 	time_t tiempo = time(0);
+	int opcion = 0, i;
+    system("Color E");
+	while(opcion != 6)
+	{
+		clrscr();
+		time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-    system("Color E");
     gotoxy(2,2);
     cout<<nombre<<" "<<apellido<<endl;
     codigo;
@@ -345,6 +347,7 @@ void ingresos()
   		case 6:{
   			break;
   		}
+		}
   	}  
 }
 void productosinventario()
@@ -671,7 +674,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0, i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1157,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0, i;
     while(opcion!=8)
     {
         clrscr();
@@ -1903,10 +1906,12 @@ void comisionvendedor()
 }
 void eliminaciones()
 {
+    int opcion = 0, i;
     system("Color E");
-    int opcion, i;
-    clrscr();
-    time_t tiempo = time(0);
+    while(opcion != 4)
+    {
+        clrscr();
+        time_t tiempo = time(0);
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
@@ -1967,6 +1972,7 @@ void eliminaciones()
         }
         case 4:{
             break;
+        }
         }
     }  
 }
