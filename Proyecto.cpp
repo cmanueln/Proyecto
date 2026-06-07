@@ -1287,6 +1287,8 @@ void loge()
       	system("Color C");
       	gotoxy(26,12);
   		cout<<"Incorrecto Intentelo de Nuevo"<<endl;
+        gotoxy(20,15);
+        cout<<"Presione cualquier tecla para continuar...";
   		getch();
   	}
   	consultal.close();
@@ -1319,6 +1321,8 @@ void ingresolog()
         	clrscr();
         	gotoxy(20,10);
         	textcolor(RED);cprintf("Lo sentimos, Codigo o Usuario ya en Uso");
+            gotoxy(20,15);
+            cout<<"Presione cualquier tecla para continuar...";
         	repetido=true;
         	log.close();
         	consultal.close();
@@ -1342,6 +1346,8 @@ void ingresolog()
 
     log.close();
     consultal.close();
+    gotoxy(20,24);
+    cout<<"Presione cualquier tecla para continuar...";
     getch();
 }
 void proveedores()
@@ -2388,7 +2394,25 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    int i;
+    system("Color B");
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(22,10);
+    cout<<"SISTEMA DE INVENTARIO Y FACTURACION"<<endl;
+    gotoxy(29,12);
+    cout<<"Derechos Reservados (c) 2025"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
