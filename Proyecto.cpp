@@ -2054,6 +2054,7 @@ void eliproductosinventario()
                     }
                     consultapi>>ingreso.cod;
                 }
+                gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
                 getch();
                 consultapi.close();
                 Temp.close();
@@ -2072,6 +2073,7 @@ void eliproductosinventario()
         consultapi.close();
         Temp.close();
         productos.close();
+        gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
         getch();
     }
 }
@@ -2154,6 +2156,7 @@ void eliclientes()
                     }
                     consultac>>cliente.nit;
                 }
+            gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
             getch();
             consultac.close();
             Temp.close();
@@ -2171,6 +2174,7 @@ void eliclientes()
     consultac.close();
     Temp.close();
     gcliente.close();
+    gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
     getch();
     }
 }
@@ -2251,6 +2255,7 @@ void eliproveedores()
                     }
                     consultap>>prov.nit;
                 }
+                gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
                 getch();
                 consultap.close();
                 Temp.close();
@@ -2269,6 +2274,7 @@ void eliproveedores()
         consultap.close();
         Temp.close();
         gproveedores.close();
+        gotoxy(17, 20); cout << "Presione cualquier tecla para volver al menu...";
         getch();
     }
 }
