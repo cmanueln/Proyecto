@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -671,7 +671,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0,i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1154,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0,i;
     while(opcion!=8)
     {
         clrscr();
@@ -1697,6 +1697,8 @@ void existenciainventario()
     }
   	gotoxy(26,14);
     cout<<"TOTAL EN EXISTENCIA.. "<<(existencia-resta)<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1776,6 +1778,7 @@ void productoacomprar()
     consultac.close();
     consultapi.close();
     consultap.close();
+    cout<<endl<<"                Presione cualquier tecla para volver al menu...";
     getch();
 }
 void ventasdeldia()
@@ -1823,6 +1826,7 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    cout<<endl<<"                Presione cualquier tecla para volver al menu...";
     getch();
     ventas.close();
     consultav.close();
@@ -1895,6 +1899,8 @@ void comisionvendedor()
     cout<<"El "<<porcentaje<<" Porciento Sobre; Q"<<total<<endl;
     gotoxy(24,11);
     cout<<"La comision del vendedor es; Q"<<comision<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();    
     ventas.close();
     consultav.close();
@@ -2054,6 +2060,8 @@ void eliproductosinventario()
                     }
                     consultapi>>ingreso.cod;
                 }
+                gotoxy(17,20);
+                cout<<"Presione cualquier tecla para volver al menu...";
                 getch();
                 consultapi.close();
                 Temp.close();
@@ -2072,6 +2080,8 @@ void eliproductosinventario()
         consultapi.close();
         Temp.close();
         productos.close();
+        gotoxy(17,20);
+        cout<<"Presione cualquier tecla para volver al menu...";
         getch();
     }
 }
@@ -2154,6 +2164,8 @@ void eliclientes()
                     }
                     consultac>>cliente.nit;
                 }
+            gotoxy(17,20);
+            cout<<"Presione cualquier tecla para volver al menu...";
             getch();
             consultac.close();
             Temp.close();
@@ -2171,6 +2183,8 @@ void eliclientes()
     consultac.close();
     Temp.close();
     gcliente.close();
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
     }
 }
@@ -2251,6 +2265,8 @@ void eliproveedores()
                     }
                     consultap>>prov.nit;
                 }
+                gotoxy(17,20);
+                cout<<"Presione cualquier tecla para volver al menu...";
                 getch();
                 consultap.close();
                 Temp.close();
@@ -2269,6 +2285,8 @@ void eliproveedores()
         consultap.close();
         Temp.close();
         gproveedores.close();
+        gotoxy(17,20);
+        cout<<"Presione cualquier tecla para volver al menu...";
         getch();
     }
 }
@@ -2294,13 +2312,14 @@ void reclientes()
     cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    	while (!consultac.eof()){
    		consultac>>cliente.nombre>>cliente.direccion>>cliente.telefono>>cliente.limitecredito;
-        cout<<"                Ingrese Nombre del Clientes..........: "<<cliente.nombre<<endl;
-        cout<<"                Ingrese Direccion del Clientes.......: "<<cliente.direccion<<endl;
-        cout<<"                Ingrese Telefono del Clientes....... : "<<cliente.telefono<<endl;
-        cout<<"                Ingrese Limite De Credito............: "<<cliente.limitecredito<<endl<<endl;
+        cout<<"                Nombre del Clientes..................: "<<cliente.nombre<<endl;
+        cout<<"                Direccion del Clientes...............: "<<cliente.direccion<<endl;
+        cout<<"                Telefono del Clientes............... : "<<cliente.telefono<<endl;
+        cout<<"                Limite De Credito....................: "<<cliente.limitecredito<<endl<<endl;
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+    cout<<endl<<"                Presione cualquier tecla para volver al menu...";
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2360,7 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    cout<<endl<<"                Presione cualquier tecla para volver al menu...";
     getch();
 }
 void reproductos()
@@ -2381,6 +2401,7 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    cout<<endl<<"                Presione cualquier tecla para volver al menu...";
     getch();
     productos.close();
     consultapi.close();
@@ -2388,7 +2409,27 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    int i;
+    system("Color B");
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(23,10);
+    cout<<"SISTEMA DE INVENTARIO Y FACTURACION"<<endl;
+    gotoxy(28,12);
+    cout<<"Derechos Reservados (C) 2025"<<endl;
+    gotoxy(23,14);
+    cout<<"Desarrollado para fines didacticos"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
