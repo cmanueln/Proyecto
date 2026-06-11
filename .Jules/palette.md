@@ -1,0 +1,3 @@
+## 2025-06-07 - [Reliable Menu Navigation & Information Screens]
+**Learning:** Legacy C++ applications with uninitialized local variables can exhibit non-deterministic behavior where menu loops exit prematurely if uninitialized stack memory matches exit conditions. Additionally, empty or generic placeholders (like the `derechos()` function) degrade perceived quality and create "mystery pauses" if navigation prompts are missing.
+**Action:** Always explicitly initialize menu control variables (e.g., `opcion = 0`) before loop entry. Standardize informational screens with consistent visual framing (ASCII 219) and centered navigation prompts (`gotoxy(17, 20)`) to ensure user-directed transitions.
