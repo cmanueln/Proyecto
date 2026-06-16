@@ -116,7 +116,7 @@ void main()
     struct tm *tlocal = localtime(&tiempo);
     char output[128];
     strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-  	int opcion;
+	int opcion = 0;
   	while(opcion!=3)
   	{
   		clrscr();
@@ -176,7 +176,7 @@ void main()
 }
 void menu()
 {
-  	int opcion;
+	int opcion = 0;
   	while (opcion !=7)
   	{
   		clrscr();
@@ -267,85 +267,88 @@ void menu()
 }
 void ingresos()
 {
-	clrscr();
-  	int opcion, i;
- 	time_t tiempo = time(0);
-    struct tm *tlocal = localtime(&tiempo);
-    char output[128];
-    strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-    system("Color E");
-    gotoxy(2,2);
-    cout<<nombre<<" "<<apellido<<endl;
-    codigo;
-    gotoxy(2,3);
-    printf("%s\n",output);
-    gotoxy(15,8);
-    for(i=0;i<50;i++)
-    {
-        printf("%c",240); 
-    }
-    gotoxy(15,18);
-    for(i=0;i<50;i++)
-    {
-        printf("%c",240); 
-    }
-     for(i=1;i<81;i++){
-            gotoxy(i,1);
-            printf("%c",219);
-            gotoxy(i,25);
-            printf("%c",219);
-        }
-    for(i=1;i<25;i++){
-        gotoxy(1,i);
-        printf("%c",219);
-        gotoxy(80,i);
-        printf("%c",219);
-    }
-    gotoxy(36,9);
-  	cout<<"INGRESOS"<<endl;
-    gotoxy(23,11);
-  	cout<<"1..........Productos al inventario"<<endl;
-    gotoxy(23,12);
-  	cout<<"2..........Empleados"<<endl;
-    gotoxy(23,13);
-  	cout<<"3..........Clientes"<<endl;
-    gotoxy(23,14);
-  	cout<<"4..........Proveedores"<<endl;
-    gotoxy(23,15);
-  	cout<<"5..........Compra de Mercaderias"<<endl;
-    gotoxy(23,16);
-  	cout<<"6..........Principal"<<endl;
-    gotoxy(23,17);
-  	cin>>opcion;
-  	switch(opcion){
-  		case 1:{
-  			productosinventario();
-  			break;
-  		}
-  		case 2:{
-        clrscr();
-        gotoxy(15,10);
-  			textcolor(RED);cprintf("Ingreso de empleados omitido por inicio de logueo");
-  			getch();
-  			break;
-  		}
-  		case 3:{
-        clientes();
-        break;
-  		}
-  		case 4:{
-  			proveedores();
-  			break;
+	int opcion = 0, i;
+	while(opcion != 6)
+	{
+		clrscr();
+		time_t tiempo = time(0);
+	    struct tm *tlocal = localtime(&tiempo);
+	    char output[128];
+	    strftime(output,128,"%d/%m/%y %H:%M",tlocal);
+	    system("Color E");
+	    gotoxy(2,2);
+	    cout<<nombre<<" "<<apellido<<endl;
+	    codigo;
+	    gotoxy(2,3);
+	    printf("%s\n",output);
+	    gotoxy(15,8);
+	    for(i=0;i<50;i++)
+	    {
+	        printf("%c",240);
+	    }
+	    gotoxy(15,18);
+	    for(i=0;i<50;i++)
+	    {
+	        printf("%c",240);
+	    }
+	     for(i=1;i<81;i++){
+	            gotoxy(i,1);
+	            printf("%c",219);
+	            gotoxy(i,25);
+	            printf("%c",219);
+	        }
+	    for(i=1;i<25;i++){
+	        gotoxy(1,i);
+	        printf("%c",219);
+	        gotoxy(80,i);
+	        printf("%c",219);
+	    }
+	    gotoxy(36,9);
+		cout<<"INGRESOS"<<endl;
+	    gotoxy(23,11);
+		cout<<"1..........Productos al inventario"<<endl;
+	    gotoxy(23,12);
+		cout<<"2..........Empleados"<<endl;
+	    gotoxy(23,13);
+		cout<<"3..........Clientes"<<endl;
+	    gotoxy(23,14);
+		cout<<"4..........Proveedores"<<endl;
+	    gotoxy(23,15);
+		cout<<"5..........Compra de Mercaderias"<<endl;
+	    gotoxy(23,16);
+		cout<<"6..........Principal"<<endl;
+	    gotoxy(23,17);
+		cin>>opcion;
+		switch(opcion){
+			case 1:{
+				productosinventario();
+				break;
+			}
+			case 2:{
+	        clrscr();
+	        gotoxy(15,10);
+				textcolor(RED);cprintf("Ingreso de empleados omitido por inicio de logueo");
+				getch();
+				break;
+			}
+			case 3:{
+	        clientes();
+	        break;
+			}
+			case 4:{
+				proveedores();
+				break;
 
-  		}
-  		case 5:{
-  			inventario();
-  			break;
-  		}
-  		case 6:{
-  			break;
-  		}
-  	}  
+			}
+			case 5:{
+				inventario();
+				break;
+			}
+			case 6:{
+				break;
+			}
+		}
+	}
 }
 void productosinventario()
 {
@@ -671,7 +674,7 @@ void inventario()
 }
 void modificaciones()
 {
-  	int opcion,i;
+	int opcion = 0, i;
   	while(opcion!=5)
     {
   	    clrscr();
@@ -1154,7 +1157,7 @@ void modproveedores()
 }
 void reportes()
 {
-    int opcion,i;
+    int opcion = 0, i;
     while(opcion!=8)
     {
         clrscr();
@@ -1903,72 +1906,75 @@ void comisionvendedor()
 }
 void eliminaciones()
 {
-    system("Color E");
-    int opcion, i;
-    clrscr();
-    time_t tiempo = time(0);
-    struct tm *tlocal = localtime(&tiempo);
-    char output[128];
-    strftime(output,128,"%d/%m/%y %H:%M",tlocal);
-    gotoxy(2,2);
-    cout<<nombre<<" "<<apellido<<endl;
-    codigo;
-    gotoxy(2,3);
-    printf("%s\n",output);
-    gotoxy(15,9);
-    for(i=0;i<50;i++)
+    int opcion = 0, i;
+    while(opcion != 4)
     {
-        printf("%c",240); 
-    }
-    gotoxy(15,18);
-    for(i=0;i<50;i++)
-    {
-        printf("%c",240);  
-    }
-    for(i=1;i<81;i++)
-    {
-        gotoxy(i,1);
-        printf("%c",219);
-        gotoxy(i,25);
-        printf("%c",219);
-    }
-    for(i=1;i<25;i++)
-    {
-        gotoxy(1,i);
-        printf("%c",219);
-        gotoxy(80,i);
-        printf("%c",219);
-    }
-    gotoxy(37,11);
-    cout<<"ELIMINACIONES"<<endl;
-    gotoxy(23,13);
-    cout<<"1..........Productos al inventario"<<endl;
-    gotoxy(23,14);
-    cout<<"2..........Clientes"<<endl;
-    gotoxy(23,15);
-    cout<<"3..........Proveedores"<<endl;
-    gotoxy(23,16);
-    cout<<"4..........Principal"<<endl;
-    gotoxy(23,17);
-    cin>>opcion;
-    switch(opcion)
-    {
-        case 1:{  
-            eliproductosinventario();
-            break;
+        system("Color E");
+        clrscr();
+        time_t tiempo = time(0);
+        struct tm *tlocal = localtime(&tiempo);
+        char output[128];
+        strftime(output,128,"%d/%m/%y %H:%M",tlocal);
+        gotoxy(2,2);
+        cout<<nombre<<" "<<apellido<<endl;
+        codigo;
+        gotoxy(2,3);
+        printf("%s\n",output);
+        gotoxy(15,9);
+        for(i=0;i<50;i++)
+        {
+            printf("%c",240);
         }
-        case 2:{
-            eliclientes();
-            break;
+        gotoxy(15,18);
+        for(i=0;i<50;i++)
+        {
+            printf("%c",240);
         }
-        case 3:{
-            eliproveedores();
-            break;
+        for(i=1;i<81;i++)
+        {
+            gotoxy(i,1);
+            printf("%c",219);
+            gotoxy(i,25);
+            printf("%c",219);
         }
-        case 4:{
-            break;
+        for(i=1;i<25;i++)
+        {
+            gotoxy(1,i);
+            printf("%c",219);
+            gotoxy(80,i);
+            printf("%c",219);
         }
-    }  
+        gotoxy(37,11);
+        cout<<"ELIMINACIONES"<<endl;
+        gotoxy(23,13);
+        cout<<"1..........Productos al inventario"<<endl;
+        gotoxy(23,14);
+        cout<<"2..........Clientes"<<endl;
+        gotoxy(23,15);
+        cout<<"3..........Proveedores"<<endl;
+        gotoxy(23,16);
+        cout<<"4..........Principal"<<endl;
+        gotoxy(23,17);
+        cin>>opcion;
+        switch(opcion)
+        {
+            case 1:{
+                eliproductosinventario();
+                break;
+            }
+            case 2:{
+                eliclientes();
+                break;
+            }
+            case 3:{
+                eliproveedores();
+                break;
+            }
+            case 4:{
+                break;
+            }
+        }
+    }
 }
 void eliproductosinventario()
 {
@@ -2301,6 +2307,7 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+    cout<<endl<<"Presione cualquier tecla para volver al menu..."<<endl;
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2339,6 +2346,7 @@ void reproveedores()
         consultap>>prov.nit;
     }   
 
+    cout<<endl<<"Presione cualquier tecla para volver al menu..."<<endl;
     gproveedores.close();
     consultap.close();
     getch();
@@ -2381,6 +2389,7 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    cout<<endl<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
     productos.close();
     consultapi.close();
@@ -2388,7 +2397,25 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    int i;
+    system("Color B");
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(24,10);
+    cout<<"SISTEMA DE INVENTARIO Y FACTURACION"<<endl;
+    gotoxy(30,12);
+    cout<<"(C) 2025 Palette UX"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
 }
