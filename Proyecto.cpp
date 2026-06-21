@@ -2387,8 +2387,30 @@ void reproductos()
 }
 void derechos()
 {
+    int i;
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(30,10);
+    cout<<"SISTEMA DE INVENTARIO"<<endl;
+    gotoxy(31,11);
+    cout<<"Version 1.0 (2023)"<<endl;
+    gotoxy(25,13);
+    cout<<"Desarrollado por: Palette Agent"<<endl;
+    gotoxy(28,14);
+    cout<<"Derechos Reservados 2023"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu...";
     getch();
 }
