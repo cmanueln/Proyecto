@@ -1,0 +1,3 @@
+## 2025-05-14 - Resolving "Mystery Pauses" with Standardized Navigation Prompts
+**Learning:** In legacy console applications using blocking input calls (like `getch()`), users often encounter "mystery pauses" where the UI remains static without indicating it is waiting for user action. Standardizing a visible navigation prompt (e.g., "Presione cualquier tecla para volver al menu...") and placing it consistently (e.g., `gotoxy(17, 20)`) eliminates this confusion and improves the application's perceived stability.
+**Action:** Always accompany `getch()` or similar blocking calls with a clear, on-screen instruction that informs the user how to proceed, ensuring the prompt is visually distinct and consistently positioned across different screens.

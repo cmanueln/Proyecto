@@ -2388,7 +2388,27 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++){
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++){
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(31,10);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(25,12);
+    cout<<"Desarrollado por: Palette Agent"<<endl;
+    gotoxy(25,14);
+    cout<<"Proyecto Final de Programacion I"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..."<<endl;
     getch();
 }
