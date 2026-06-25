@@ -1,0 +1,3 @@
+## 2026-06-25 - Standardized Navigation Prompts
+**Learning:** In legacy console applications without a cursor or obvious interaction states, users often experience "mystery pauses" where the program waits for input without informing the user. Standardizing a prompt like "Presione cualquier tecla para volver al menu..." across all report and informational screens significantly reduces cognitive load.
+**Action:** Always verify if a `getch()` or equivalent input-blocking call is preceded by a clear instruction to the user, and standardize the phrasing of these instructions across the application.
