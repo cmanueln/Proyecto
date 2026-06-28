@@ -1697,6 +1697,7 @@ void existenciainventario()
     }
   	gotoxy(26,14);
     cout<<"TOTAL EN EXISTENCIA.. "<<(existencia-resta)<<endl;
+    cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
     getch();
     ventas.close();
     consultav.close();
@@ -1776,6 +1777,7 @@ void productoacomprar()
     consultac.close();
     consultapi.close();
     consultap.close();
+    cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
     getch();
 }
 void ventasdeldia()
@@ -1823,6 +1825,7 @@ void ventasdeldia()
     }
     cout<<"                         Total de las Ventas del Dia. "<<total<<endl;
     cout<<"*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-"<<endl;
+    cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
     getch();
     ventas.close();
     consultav.close();
@@ -1895,6 +1898,7 @@ void comisionvendedor()
     cout<<"El "<<porcentaje<<" Porciento Sobre; Q"<<total<<endl;
     gotoxy(24,11);
     cout<<"La comision del vendedor es; Q"<<comision<<endl;
+    cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
     getch();    
     ventas.close();
     consultav.close();
@@ -2301,6 +2305,7 @@ void reclientes()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
    		consultac>>cliente.nit;
    	}
+	cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
    	getch();
    	gcliente.close();
 	consultac.close();
@@ -2341,6 +2346,7 @@ void reproveedores()
 
     gproveedores.close();
     consultap.close();
+    cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
     getch();
 }
 void reproductos()
@@ -2381,6 +2387,7 @@ void reproductos()
         cout<<"     #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-"<<endl<<endl;
         consultapi>>ingreso.cod;
     }
+    cout << endl << "Presione cualquier tecla para volver al menu..." << endl;
     getch();
     productos.close();
     consultapi.close();
@@ -2388,7 +2395,29 @@ void reproductos()
 void derechos()
 {
     clrscr();
-    cout<<""<<endl;
-    cout<<""<<endl;
+    system("Color B");
+    int i;
+    for(i=1;i<81;i++)
+    {
+        gotoxy(i,1);
+        printf("%c",219);
+        gotoxy(i,25);
+        printf("%c",219);
+    }
+    for(i=1;i<25;i++)
+    {
+        gotoxy(1,i);
+        printf("%c",219);
+        gotoxy(80,i);
+        printf("%c",219);
+    }
+    gotoxy(32,10);
+    cout<<"DERECHOS DE AUTOR"<<endl;
+    gotoxy(26,12);
+    cout<<"Sistema de Gestion de Ventas"<<endl;
+    gotoxy(29,14);
+    cout<<"Version 1.0 - Anno 2026"<<endl;
+    gotoxy(17,20);
+    cout<<"Presione cualquier tecla para volver al menu..." << endl;
     getch();
 }
