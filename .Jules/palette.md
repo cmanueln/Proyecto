@@ -1,0 +1,3 @@
+## 2026-06-29 - Menu Persistence and Variable Initialization in Legacy C++
+**Learning:** In legacy C++ console applications, uninitialized local variables (like `opcion`) can lead to unpredictable behavior, such as immediate menu exits. Furthermore, inconsistent menu persistence (some menus looping, others returning to parent after one action) creates a jarring user experience and increases cognitive load as users must relearn navigation patterns for each submenu.
+**Action:** Always explicitly initialize control variables for loops and standardize menu persistence using `while` loops across all submenus to ensure a predictable and fluid navigation experience.
