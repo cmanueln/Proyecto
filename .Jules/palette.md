@@ -1,0 +1,3 @@
+## 2026-07-01 - Standardized Navigation and Persistence in Legacy CLI
+**Learning:** Standardizing navigation prompts ('Presione cualquier tecla para volver al menu...') and visual framing (ASCII 219) across informational screens significantly reduces user cognitive load and eliminates 'mystery pauses'. Furthermore, implementing persistent loops in submenus prevents frustrating 'ejection' after a single task, creating a more professional 'navigation tree' experience.
+**Action:** Always ensure terminal-based submenus use `while` loops for persistence and every static/report screen provides an explicit instruction before waiting for input.
