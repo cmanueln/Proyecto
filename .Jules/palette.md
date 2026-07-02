@@ -1,0 +1,3 @@
+## 2026-07-02 - Standardizing Navigation and Framing in Legacy TUIs
+**Learning:** In legacy terminal applications, users often face "mystery pauses" where the system waits for input without a clear prompt. Standardizing on a consistent navigation prompt ('Presione cualquier tecla para volver al menu...') and visual context (using ASCII frames and color themes) significantly reduces cognitive load and makes the application feel more polished and intentional.
+**Action:** Always provide clear exit/navigation instructions at the end of informational or report screens in console applications. Use consistent column offsets (e.g., `gotoxy(17, y)` for centering 47-character prompts on 80-col displays) to maintain visual balance.
