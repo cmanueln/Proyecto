@@ -1,0 +1,3 @@
+## 2025-05-14 - Standardizing Navigation Prompts and Visual Framing
+**Learning:** Standardizing navigation prompts ('Presione cualquier tecla para volver al menu...') and visual framing (ASCII 219 with consistent color codes) across informational screens significantly reduces user cognitive load and eliminates 'mystery pauses' in legacy console applications.
+**Action:** Always include a clear navigation prompt before input-blocking calls (like `getch()`) in CLI applications to ensure the user knows the system is waiting for them. Use consistent visual containers (like ASCII frames) to establish a distinct context for different types of information.
